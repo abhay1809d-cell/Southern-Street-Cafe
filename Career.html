@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career - Southern Street Cafe</title>
+
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0e0e0e;
+            font-family: "Poppins", sans-serif;
+            color: #fff;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 42px;
+            font-weight: 700;
+            color: #f8d07a;
+            margin-bottom: 10px;
+            animation: fadeDown 1s ease;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        /* HERO */
+        .career-hero {
+            height: 70vh;
+            background: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93")
+                    center/cover no-repeat;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .career-hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(27, 194, 43, 0.795);
+        }
+        .career-hero h1 {
+            position: relative;
+            z-index: 3;
+            font-size: 55px;
+            text-align: center;
+            font-weight: 800;
+            color: #e74848;
+            animation: fadeUp 1.2s ease;
+        }
+
+        /* WHY WORK WITH US */
+        .career-section {
+            padding: 70px 10%;
+        }
+
+        .career-sub {
+            text-align: center;
+            color: #ccc;
+            max-width: 750px;
+            margin: auto;
+            margin-bottom: 50px;
+            animation: fadeUp 1.4s ease;
+        }
+
+        .career-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+            gap: 30px;
+        }
+
+        .career-box {
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 18px;
+            text-align: left;
+            border: 1px solid #333;
+            transition: 0.4s;
+            transform: translateY(40px);
+            opacity: 0;
+            animation: boxAnim 1.2s forwards ease;
+        }
+
+        .career-box:nth-child(2) { animation-delay: .2s; }
+        .career-box:nth-child(3) { animation-delay: .4s; }
+        .career-box:nth-child(4) { animation-delay: .6s; }
+
+        .career-box:hover {
+            transform: translateY(-10px);
+            background: #222;
+            border-color: #f8d07a;
+            box-shadow: 0 0 20px rgba(248,208,122,0.25);
+        }
+
+        .career-box i {
+            font-size: 42px;
+            color: #f8d07a;
+            margin-bottom: 15px;
+        }
+
+        .career-box h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .career-box p {
+            color: #bbb;
+        }
+
+        /* JOB APPLY BOX */
+        .job-box {
+            margin-top: 70px;
+            padding: 45px;
+            background: #141414;
+            border-radius: 20px;
+            border: 1px solid #333;
+            text-align: center;
+            animation: fadeUp 1.3s ease;
+        }
+
+        .job-box h3 {
+            font-size: 32px;
+            color: #f8d07a;
+            margin-bottom: 10px;
+        }
+
+        .job-box p {
+            color: #ccc;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .apply-btn {
+            background: #f8d07a;
+            color: #000;
+            padding: 18px 45px;
+            font-size: 22px;
+            font-weight: 700;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .apply-btn:hover {
+            background: #ffe9a9;
+            transform: scale(1.07);
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes boxAnim {
+            from { opacity: 0; transform: translateY(50px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="career-hero">
+        <h1>Build Your Career With Southern Street Cafe</h1>
+    </section>
+
+    <!-- MAIN CAREER SECTION -->
+    <section class="career-section">
+
+        <h2>Why Work With Us?</h2>
+        <p class="career-sub">
+            Southern Street Cafe is more than a workplace — it’s a place to grow, learn, innovate,
+            and build a strong career with a brand that is rising fast in the café industry.
+        </p>
+
+        <div class="career-grid">
+
+            <div class="career-box">
+                <i class="fas fa-user-friends"></i>
+                <h3>Friendly Work Culture</h3>
+                <p>We maintain a positive environment with supportive teams and healthy communication.</p>
+            </div>
+
+            <div class="career-box">
+                <i class="fas fa-mug-hot"></i>
+                <h3>Professional Barista Training</h3>
+                <p>Hands-on training with world-class brewing techniques and coffee expertise.</p>
+            </div>
+
+            <div class="career-box">
+                <i class="fas fa-chart-line"></i>
+                <h3>Growth Opportunities</h3>
+                <p>Grow from barista to manager — we promote talent from within.</p>
+            </div>
+
+            <div class="career-box">
+                <i class="fas fa-gift"></i>
+                <h3>Employee Benefits</h3>
+                <p>Competitive salary, incentives, bonuses & flexible shifts.</p>
+            </div>
+
+        </div>
+
+        <!-- JOB APPLY SECTION -->
+        <div class="job-box">
+            <h3>We Are Hiring!</h3>
+            <p>We’re looking for Baristas, Cafe Managers, Chefs & Customer Executives.</p>
+
+            <!-- APPLY BUTTON (WORKING) -->
+            <a href="index.html#contactForm" class="apply-btn">Apply for Job</a>
+        </div>
+
+    </section>
+
+</body>
+<!-- ⭐⭐⭐ AUTO GLOBAL ANIMATION ENGINE FOR ENTIRE PAGE ⭐⭐⭐ -->
+<style>
+
+    /* Base Setup */
+    .auto-anim {
+        opacity: 0;
+        transform: translateY(40px);
+        filter: blur(5px);
+        transition: all 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .auto-anim.show {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+
+    /* Randomized Animation Patterns */
+    .auto-anim:nth-child(3n)     { transform: translateY(60px) scale(.95); }
+    .auto-anim:nth-child(3n).show { transform: translateY(0) scale(1); }
+
+    .auto-anim:nth-child(4n)     { transform: translateX(-60px); }
+    .auto-anim:nth-child(4n).show { transform: translateX(0); }
+
+    .auto-anim:nth-child(5n)     { transform: translateX(60px); }
+    .auto-anim:nth-child(5n).show { transform: translateX(0); }
+
+    /* Card Hover Effects */
+    .auto-anim:hover {
+        transform: translateY(-10px) scale(1.03);
+        transition: all .4s ease-out;
+    }
+
+    /* Golden Shine Hover */
+    .shine {
+        position: relative;
+        overflow: hidden;
+    }
+    .shine::after {
+        content: "";
+        position: absolute;
+        top: -100%;
+        left: -150%;
+        width: 200%;
+        height: 250%;
+        background: linear-gradient(120deg, transparent, rgba(255,255,255,0.35), transparent);
+        transform: rotate(20deg);
+        transition: .7s ease;
+    }
+    .shine:hover::after {
+        top: 120%;
+        left: 120%;
+    }
+
+</style>
+
+<script>
+
+    /* APPLY AUTO CLASS TO EVERY IMPORTANT ELEMENT */
+    document.querySelectorAll(
+        "section, h1, h2, h3, p, .career-box, .job-box, .apply-btn, div"
+    ).forEach(el => {
+        el.classList.add("auto-anim", "shine");
+    });
+
+    /* SCROLL REVEAL ENGINE */
+    const reveal = new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting){
+                entry.target.classList.add("show");
+            }
+        });
+    });
+
+    document.querySelectorAll(".auto-anim").forEach(el => reveal.observe(el));
+
+</script>
+
+<!-- ⭐⭐⭐ PREMIUM APPLY BUTTON ANIMATION ENGINE ⭐⭐⭐ -->
+<style>
+
+.apply-btn {
+    position: relative;
+    display: inline-block;
+    padding: 18px 50px;
+    background: linear-gradient(135deg, #f8d07a, #ffe9a9);
+    color: #000;
+    font-size: 22px;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    overflow: hidden;
+    animation: floatUp 3s ease-in-out infinite, glowPulse 2s ease-in-out infinite;
+    transition: .3s ease;
+}
+
+/* Light shine sweep */
+.apply-btn::after {
+    content: "";
+    position: absolute;
+    top: -120%;
+    left: -150%;
+    width: 200%;
+    height: 300%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.45),
+        transparent
+    );
+    transform: rotate(25deg);
+    transition: .7s ease;
+}
+
+.apply-btn:hover::after {
+    top: 120%;
+    left: 120%;
+}
+
+.apply-btn:hover {
+    transform: scale(1.08);
+}
+
+/* Button “floating” movement */
+@keyframes floatUp {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* Soft glowing pulse */
+@keyframes glowPulse {
+    0%   { box-shadow: 0 0 0px rgba(248,208,122,0.0); }
+    50%  { box-shadow: 0 0 25px rgba(248,208,122,0.45); }
+    100% { box-shadow: 0 0 0px rgba(248,208,122,0.0); }
+}
+
+</style>
+</html>
+

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>South Street Cafe Blogs</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ---------------- GLOBAL ---------------- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: url('https://images.pexels.com/photos/324028/pexels-photo-324028.jpeg?auto=compress')
+        no-repeat center center/cover;
+    backdrop-filter: blur(2px);
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+}
+header h1 {
+    font-size: 45px;
+    margin: 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* BLOG GRID */
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding: 60px;
+}
+
+/* CARD */
+.blog-card {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    transition: transform .4s ease, box-shadow .4s ease;
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+    cursor: pointer;
+    position: relative;
+}
+
+/* CARD HOVER = SHAKE + ZOOM */
+.blog-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0px 12px 40px rgba(0,0,0,0.5);
+}
+.blog-card:active {
+    transform: scale(0.96) rotate(1deg);
+}
+
+/* CARD IMAGE */
+.blog-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: .4s ease;
+}
+.blog-card:hover img {
+    transform: scale(1.12);
+}
+
+/* CONTENT */
+.blog-content {
+    padding: 22px;
+    color: #fff;
+}
+.blog-content h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #ffe9c6;
+}
+.blog-content p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* READ BUTTON */
+.read-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: #c9965f; 
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+.read-btn:hover {
+    background: #8a5a2b;
+    transform: scale(1.1);
+}
+
+/* ANIMATIONS: SLIDE IN */
+@keyframes slideUp {
+    0% { transform: translateY(120px); opacity: 0; }
+    100% { transform: translateY(0px); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Our Coffee Blogs</h1>
+</header>
+
+<div class="blog-container">
+
+    <!-- BLOG 1 -->
+    <div class="blog-card">
+        <img src="https://images.pexels.com/photos/374147/pexels-photo-374147.jpeg" alt="">
+        <div class="blog-content">
+            <h3>Rich Espresso Secrets</h3>
+            <p>Learn how top cafes make deep, bold and aromatic espresso shots.</p>
+            <a href="#" class="read-btn">Read More</a>
+        </div>
+    </div>
+
+    <!-- BLOG 2 -->
+    <div class="blog-card">
+        <img src="https://images.pexels.com/photos/296888/pexels-photo-296888.jpeg" alt="">
+        <div class="blog-content">
+            <h3>Fresh Beans Matter</h3>
+            <p>Why roasted coffee beans take your coffee experience to another level.</p>
+            <a href="#" class="read-btn">Read More</a>
+        </div>
+    </div>
+
+    <!-- BLOG 3 -->
+    <div class="blog-card">
+        <img src="https://images.pexels.com/photos/585750/pexels-photo-585750.jpeg" alt="">
+        <div class="blog-content">
+            <h3>Perfect Milk Froth</h3>
+            <p>The silky texture that makes cappuccino truly magical.</p>
+            <a href="#" class="read-btn">Read More</a>
+        </div>
+    </div>
+
+    <!-- BLOG 4 -->
+    <div class="blog-card">
+        <img src="https://images.pexels.com/photos/230477/pexels-photo-230477.jpeg" alt="">
+        <div class="blog-content">
+            <h3>Cafe Vibes</h3>
+            <p>Ambience, aroma & design — everything affects customer attraction.</p>
+            <a href="#" class="read-btn">Read More</a>
+        </div>
+    </div>
+
+    <!-- BLOG 5 -->
+    <div class="blog-card">
+        <img src="https://images.pexels.com/photos/324028/pexels-photo-324028.jpeg" alt="">
+        <div class="blog-content">
+            <h3>Coffee Origins</h3>
+            <p>Ethiopia, Brazil, Colombia – every origin has a story in every sip.</p>
+            <a href="#" class="read-btn">Read More</a>
+        </div>
+    </div>
+
+    <!-- BLOG 6 -->
+    <div class="blog-card">
+        <img src="https://images.pexels.com/photos/374917/pexels-photo-374917.jpeg" alt="">
+        <div class="blog-content">
+            <h3>Cafe-Style Coffee at Home</h3>
+            <p>Simple tricks to bring cafe taste inside your kitchen.</p>
+            <a href="#" class="read-btn">Read More</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

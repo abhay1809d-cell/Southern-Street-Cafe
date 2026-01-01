@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .blog-card img {
+    animation: smoothMove 6s linear infinite;
+}
+.blog-card {
+    background: #d68016;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.blog-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #f6f3f1;
+}
+
+/* IMPORTANT: Full text hide */
+.full-text {
+    display: none;
+}
+
+.read-btn {
+    margin-top: 10px;
+    background: #6b4f36;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: #8b6847;
+}
+</style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>South Street Cafe Blogs</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* ---------------- GLOBAL ---------------- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: url('blogs/brown-concrete-wall-with-scratches-vector_53876-143109.jpg')
+        no-repeat center center/cover;
+    backdrop-filter: blur(2px);
+    color: #efac9a;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+}
+header h1 {
+    font-size: 45px;
+    margin: 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* BLOG GRID */
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding: 60px;
+}
+
+/* CARD */
+.blog-card {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    transition: transform .4s ease, box-shadow .4s ease;
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+    cursor: pointer;
+    position: relative;
+}
+
+/* CARD HOVER = SHAKE + ZOOM */
+.blog-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0px 12px 40px rgba(0,0,0,0.5);
+}
+.blog-card:active {
+    transform: scale(0.96) rotate(1deg);
+}
+
+/* CARD IMAGE */
+.blog-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: .4s ease;
+}
+.blog-card:hover img {
+    transform: scale(1.12);
+}
+
+/* CONTENT */
+.blog-content {
+    padding: 22px;
+    color: #fff;
+}
+.blog-content h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #b2d874;
+}
+.blog-content p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* READ BUTTON */
+.read-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: #c9965f; 
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+.read-btn:hover {
+    background: #8a5a2b;
+    transform: scale(1.1);
+}
+
+/* ANIMATIONS: SLIDE IN */
+@keyframes slideUp {
+    0% { transform: translateY(120px); opacity: 0; }
+    100% { transform: translateY(0px); opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="moving">CAFE Blogs</h1>
+</header>
+
+<div class="blog-container">
+
+    <!-- BLOG 1 -->
+    <div class="blog-card">
+        <img src="blogs/AdobeStock_660681335.jpeg" alt="">
+        <h3>The Untold Journey: 20 Years Behind SOUTHERN STREET CAFE
+</h3>
+        <p class="blog-text">
+        <span class="short-text">
+            The story of Southern Street Cafe doesn't begin with a bustling storefront, but in the quiet warehouses and lush plantations where the world's finest coffee beans are sourced. For two decades, the name behind Southern Street Cafe was synonymous with excellence in the B2B coffee trading business. We weren't just moving commodities; we were cultivating relationships, mastering the art of the perfect roast profile, and providing the foundational, high-quality material for countless successful cafes across the nation.
+         <span style="display:block; margin-top:12px;"></span>
+        </span>
+        <span class="full-text">
+            Our heritage is in the purity of the product—an unwavering commitment to the fundamentals of coffee that defined the "SOUTHERN STREET CAFE" standard. We learned, day in and day out, that consistency and quality are not just buzzwords; they are the bedrock of great coffee.
+
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+    <!-- BLOG 2 -->
+    <div class="blog-card">
+        
+        <img src="blogs/Blog-Main-different-types-of-coffee-drinks.png" alt="">
+        
+    
+            <h3>From Bean Trading to Café Culture: Our Evolution Story
+</h3>
+            <p class="blog-text">
+        <span class="short-text">
+            Yet, after years of supplying the industry, a simple question emerged: why keep the secret to ourselves? We realized our true passion wasn't just in trading the bean, but in crafting the perfect, uncompromised cup and sharing that ritual directly with the customer. What started as a passion for sourcing the finest beans has grown into a space where people connect, unwind, and taste stories in every cup
+         <span style="display:block; margin-top:16px;"></span>
+         
+         
+        </span>
+        <span class="full-text">
+            This realization sparked the transition from silent supplier to beloved destination. It's where 20 years of expertise finally meets the consumer’s demand for genuine quality.
+
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+
+    <!-- BLOG 3 -->
+    <div class="blog-card">
+        <img src="blogs/71njsLSyMvL._AC_UF894,1000_QL80_.jpg" alt="">
+        
+            <h3>FOCO Model Explained: The Smartest Franchise System in India
+</h3>
+            <p class="blog-text">
+        <span class="short-text">
+            The transition into franchising requires growth, but never at the expense of the quality that is our legacy. To ensure that every single cup served upholds the rigorous standards we developed over two decades,Southern Street Cafe is strategically emerging into the market using the Franchise Owned, Company Operated (FOCO) model.
+        <span style="display:block; margin-top:12px;"></span>
+        </span>
+        <span class="full-text">
+           Under this structure, our franchise partners provide the capital and own the asset, while the Company (Southern Street Cafe) retains full responsibility for the daily operations, staffing, quality control, and customer experience. This allows us to guarantee that the perfect roast, the precise grind, and the signature "SOUTHERN STREET" service are flawlessly executed in every location. 
+            <span style="display:block; margin-top:12px;"></span>
+           The FOCO approach is our promise: a perfectly repeatable, low-risk, high-quality investment for our partners, and a reliable, exceptional coffee experience for our customers.Southern Street Cafe isn't just selling coffee; we're selling a legacy, one consistently perfect cup at a time.
+
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+
+
+    <!-- BLOG 4 -->
+    <div class="blog-card">
+        <img src="blogs/10-best-vanilla-infused-coffee-blends-for-luxurious-morning-rituals.png" alt="">
+        <h3>
+The Future of Coffee: Why Infused Brews Are Taking Over
+
+</h3>
+            <p class="blog-text">
+        <span class="short-text">
+            You know the coffee market is saturated—but that’s only if you’re selling yesterday’s cup. Southern Street Cafe is pioneering the infused coffee revolution, turning the daily ritual into an elevated sensory experience. Backed by 20-year legacy of trade expertise, we offer investors a scalable, flexible, and high-margin business model designed to dominate the market across multiple consumer segments.
+        <span style="display:block; margin-top:18px;"></span>
+        </span>
+        <span class="full-text">
+           We don’t just brew coffee; we craft flavour stories. Our proprietary infusion techniques deliver subtle, complex, and memorable profiles—from smoked caramel and citrus zest to barrel-aged spice—creating a unique selling proposition that drives repeat business and premium pricing.
+
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+
+    <!-- BLOG 5 -->
+    <div class="blog-card">
+        <img src="blogs/cotswold_blog_1300_x_750_px_10_2f96812d-692a-4f52-a68b-7f9e29c75a32.png" alt="">
+        <h3>
+What Makes a Perfect Cup? The Science Behind Consistency
+
+</h3>
+            <p class="blog-text">
+        <span class="short-text">
+           A perfect cup of coffee isn’t luck — it’s a science. From grind size to water temperature, every step shapes the flavour. Too fine a grind turns coffee bitter; too coarse makes it weak. Even a few seconds in brewing time can change everything. At Southern Street Cafe, we use precise methods, fresh beans, and perfected recipes to deliver the same rich, smooth cup every single time.
+ 
+        <span style="display:block; margin-top:18px;"></span>
+        </span>
+        <span class="full-text">
+           Consistency is our secret strength. Every batch is weighed, timed, and prepared with expert precision. Whether you visit once or a hundred times, every cup delivers the same smooth flavour, the same aroma, and the same Southern Street Café signature finish.<br><br>
+
+Because great coffee isn’t just brewed…<br><br>
+It’s engineered.<br><br>
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+
+       
+
+    <!-- BLOG 6 -->
+    <div class="blog-card">
+        <img src="blogs/coffee-shop-shop-coffee-cafe.jpg" alt="">
+        <h3>
+The Power of Three: Versatility Meets Profitability
+</h3>
+            <p class="blog-text">
+        <span class="short-text">
+           The core strength of a Southern Street Café franchise is its adaptability. We recognize that one size does not fit all markets. Our unique model allows you to deploy your investment across three specialized formats, maximizing your reach and operational efficiency in any location.
+        <span style="display:block; margin-top:18px;"></span>
+        </span>
+        <span class="full-text">
+          The power of a great café lies in its ability to adapt. At Southern Street Café, our three-format model is built to fit every market — from fast-paced cities to premium luxury spaces. One brand, three powerful ways to win.
+
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+
+        
+    <!-- BLOG 7 -->
+<div class="blog-card">
+    <img src="blogs/1762324438077_image_1762324438000.jpg" alt="">
+    <h3>
+1. Quick Service Restaurant Model: The Speed of Flavor
+
+</h3>
+            <p class="blog-text">
+        <span class="short-text">
+          Designed for high-volume foot traffic areas like transit hubs, malls, and business districts, the QSR model focuses on speed, efficiency, and core product excellence.
+        <span style="display:block; margin-top:18px;"></span>
+        </span>
+        <span class="full-text">
+           Focus: Express service, limited seating, and optimized digital ordering.<br><br>
+Menu: Rapid-serve infused hot and cold beverages, premium grab-and-go pastries.<br><br>
+Investment Profile: Lower capital expenditure, high-turnover returns.<br><br>
+        </span>
+    </p>
+
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+<!-- BLOG 8 -->
+<div class="blog-card">
+    <img src="blogs/AdobeStock_702266461.jpeg" alt="">
+      <h3>
+  <h3>
+2. Full-Service Restaurant Model: The Community Hub
+</h3>
+</h3>
+    <p class="blog-text">
+        <span class="short-text">
+            This is the perfect mid-range model for suburban areas and town centers. It offers a relaxed atmosphere where customers can linger, work, and socialize, featuring an expanded food menu tailored to complement our infused brews.
+         <span style="display:block; margin-top:18px;"></span>
+        </span>
+        <span class="full-text">
+            Focus: Comfortable seating, full-service counter, and a broader food selection (sandwiches, salads, light meals).<br><br>
+Menu: Our full range of infused coffees, signature non-coffee beverages, and all-day dining options.<br><br>
+Investment Profile: Balanced investment for strong community loyalty and diverse revenue streams.<br><br>
+        </span>
+    </p>
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+<!-- BLOG 9 -->
+<div class="blog-card">
+    <img src="blogs/photo-1509042239860-f550ce710b93.jpeg" alt="">
+    <h3>
+3. Fine Dine Style Model: The Elite Experience
+
+</h3>
+    <p class="blog-text">
+        <span class="short-text">
+            The ultimate destination for coffee connoisseurs, designed for high-end hospitality districts, luxury hotels, or flagship city locations. This model treats coffee as an artisanal ingredient, offering tasting flights, pairing menus, and sophisticated business class services.
+         <span style="display:block; margin-top:18px;"></span>
+        </span>
+        <span class="full-text">
+        Focus: Cubical services, exquisite presentation, limited-edition beans, coffee-cocktail creations; ideal for corporate business meetings.<br><br>
+Menu: Highly specialized menu, deconstructed coffee experiences, and curated dessert pairings.<br><br>
+Investment Profile: Highest margin potential driven by premium pricing and a unique, luxurious customer draw.<br><br>
+        </span>
+    </p>
+    <button class="read-btn" onclick="toggleText(this)">Read More</button>
+</div>
+</div>
+
+</body>
+</html>
+
+<script>
+function toggleText(button) {
+    const card = button.parentElement;
+    const fullText = card.querySelector(".full-text");
+    const shortText = card.querySelector(".short-text");
+
+    if (fullText.style.display === "none") {
+        fullText.style.display = "inline";
+        button.textContent = "Read Less";
+    } else {
+        fullText.style.display = "none";
+        button.textContent = "Read More";
+    }
+}
+</script>
+<style>
+    .blog-card h3 {
+    animation: smoothMove 6s linear infinite;
+    display: inline-block;
+    position: relative;
+}
+/* UNIVERSAL NON-STOP SMOOTH MOVING ANIMATION */
+.moving {
+    display: inline-block;
+    position: relative;
+    animation: smoothMove 6s linear infinite;
+}
+
+@keyframes smoothMove {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(18px); }
+    100% { transform: translateX(0); }
+}
+</style>
+
+<script>
+// Auto-apply moving class to any item you want
+// bas jis element ko move karwana ho usme class="moving" add kar do
+</script>
